@@ -11,6 +11,6 @@
 
 > 如果你不了解 `go-cqhttp`, 可以从这里了解一下: [go-cqhttp 文档](https://docs.go-cqhttp.org/) / [go-cqhttp 仓库](https://github.com/Mrs4s/go-cqhttp)
 
-## 下载
+## 📥 下载
 
 你可以在 [nuget.org](https://www.nuget.org/packages/EleCho.GoCqHttpSdk) 下载到本库的发布包, 也可以直接在 [Visual Studio](https://visualstudio.microsoft.com/) 中[为项目添加包引用](https://learn.microsoft.com/zh-cn/nuget/quickstart/install-and-use-a-package-in-visual-studio).
